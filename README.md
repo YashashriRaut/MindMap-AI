@@ -1,9 +1,9 @@
+
 # Self-identifying the mental health status and get guidance for support
 
 > **Project Description:**  
 > Many individuals struggle to identify mental health issues on their own, leading to delayed intervention. This project aims to develop a self-assessment tool that allows individuals to evaluate their mental health status and receive personalized guidance and support resources for better well-being.
 
----
 
 ## 🌟 Overview & System Highlights
 
@@ -44,7 +44,6 @@
 6. **Support & Helplines Directory**:
    - Dynamic helpline directory managed by Admin with clickable `tel:` phone links and external resources (**Tele-MANAS**, **iCall**, **AASRA**, **Vandrevala Foundation**, **988**, **Samaritans**, **Find A Helpline**).
 
----
 
 ## 🛠️ Technology Stack
 
@@ -55,7 +54,7 @@
 - **Data Persistence**: Device-local JSON persistence under `%LOCALAPPDATA%\MindMapAI\` (`history.json`, `users.json`, `resources.json`, `referrals.json`).
 - **Testing**: xUnit (`MindMapAI.Tests`) covering scoring cutoffs, reverse scoring, safety triggers, domain coping prioritization, crisis chat interception, auth/role approval, user history isolation, and referrals.
 
----
+
 
 ## 🚀 How to Run the Website
 
@@ -82,7 +81,7 @@ dotnet run --project MindMapAI --launch-profile http
 ```
 Then visit [http://localhost:5215](http://localhost:5215).
 
----
+
 
 ## 🎓 Demo Accounts (Built-In for Testing)
 On the **Log In** page, quick-fill buttons are available for testing all three roles:
@@ -90,7 +89,11 @@ On the **Log In** page, quick-fill buttons are available for testing all three r
 - **Counselor:** `counselor@mindmapai.local` / `Counselor@123`
 - **Admin:** `admin@mindmapai.local` / `Admin@123`
 
----
+
 
 ## 🔒 Privacy & Medical Disclaimer
 MindMapAI is an academic self-reflection and early-intervention screening project — **not** a substitute for clinical diagnosis or professional medical care. Assessment data is stored locally on the host machine, Admin analytics are strictly anonymized, and Counselor sharing requires explicit user consent. If you are in crisis, please call **112**, **Tele-MANAS (14416)**, or **AASRA (9820466627)** immediately.
+
+# MindMap-AI
+A web-based mental health self-assessment and guidance platform with multilingual support and AI-powered assistance
+ myrepo/main
