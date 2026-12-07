@@ -4,6 +4,9 @@
 > **Project Description:**  
 > Many individuals struggle to identify mental health issues on their own, leading to delayed intervention. This project aims to develop a self-assessment tool that allows individuals to evaluate their mental health status and receive personalized guidance and support resources for better well-being.
 
+**Live Deployment**
+Frontend & API (Vercel): https://mindmapai-app.runasp.net/
+
 
 ## 🌟 Overview & System Highlights
 
